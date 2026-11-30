@@ -90,17 +90,17 @@
     "annoyance": "A spell check that wants my writing sent away."
   },
   {
-    "slug": "vox",
-    "name": "Vox",
-    "tagline": "Say it. Your PC does it.",
+    "slug": "voxstride",
+    "name": "VoxStride",
+    "tagline": "An AI companion on your Windows desktop.",
     "category": "Voice",
-    "platformNote": "Windows 11",
+    "platformNote": "Windows 10 and 11",
     "status": {
       "kind": "early",
-      "label": "Early releases"
+      "label": "In progress"
     },
     "accent": "#a08fff",
-    "accent2": "#f5a742",
+    "accent2": "#5cc8f0",
     "mark": "<rect x=\"19\" y=\"9\" width=\"10\" height=\"18\" rx=\"5\"/><path d=\"M13 23a11 11 0 0 0 22 0M24 34v5\"/>",
     "annoyance": "Doing by hand what I could just say."
   }

@@ -17,7 +17,7 @@ When it turns out useful, I put it on **[nisarworks.com](https://nisarworks.com/
   <a href="https://nisarworks.com/products/netmerge-android/"><img src="assets/netmerge-android.svg" width="49%" alt="NetMerge for Android: Wi-Fi and mobile data, at the same time. Beta, Android 10 and newer."></a>
   <a href="https://nisarworks.com/products/pullwell/"><img src="assets/pullwell.svg" width="49%" alt="Pullwell: Downloads that finish. Early releases, Windows 10 and 11."></a>
   <a href="https://nisarworks.com/products/clearwrite/"><img src="assets/clearwrite.svg" width="49%" alt="ClearWrite: A proofreader that stays on your PC. Beta, Windows."></a>
-  <a href="https://nisarworks.com/products/vox/"><img src="assets/vox.svg" width="49%" alt="Vox: Say it. Your PC does it. Early releases, Windows 11."></a>
+  <a href="https://nisarworks.com/products/voxstride/"><img src="assets/voxstride.svg" width="49%" alt="VoxStride: An AI companion on your Windows desktop. In progress, Windows 10 and 11."></a>
 </p>
 
 Each one has its own page with screenshots, what it does and what it can't do yet. **[See them all at nisarworks.com/products](https://nisarworks.com/products/)**
